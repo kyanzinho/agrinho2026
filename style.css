@@ -1,0 +1,346 @@
+/* =========================================
+ROOT / DESIGN SYSTEM
+ALTERE AQUI AS CORES PRINCIPAIS
+========================================= */
+:root {
+    --color-primary: #2e7d32;
+    --color-secondary: #81c784;
+    --color-bg: #f6fff7;
+    --color-surface: #ffffff;
+    --color-text: #1f2937;
+    --color-muted: #6b7280;
+  
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+  
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+  
+    --shadow: 0 10px 30px rgba(0,0,0,0.08);
+  
+    --transition: 0.3s ease;
+  
+    font-size: 16px;
+  }
+  
+  /* =========================================
+  MODO ALTO CONTRASTE
+  ========================================= */
+  body.high-contrast {
+    --color-primary: #ffff00;
+    --color-secondary: #ffffff;
+    --color-bg: #000000;
+    --color-surface: #111111;
+    --color-text: #ffffff;
+    --color-muted: #d1d5db;
+  }
+  
+  /* =========================================
+  RESET
+  ========================================= */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  img {
+    width: 100%;
+    display: block;
+    border-radius: var(--radius-md);
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+    transition: background var(--transition);
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  button {
+    cursor: pointer;
+    border: none;
+  }
+  
+  /* =========================================
+  UTILITÁRIOS
+  ========================================= */
+  .container {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+  }
+  
+  .section {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .alt-bg {
+    background: rgba(0,0,0,0.03);
+  }
+  
+  .section-heading {
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .section-heading h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  /* =========================================
+  HEADER
+  ========================================= */
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  
+    background: var(--color-surface);
+    box-shadow: var(--shadow);
+  }
+  
+  .header-content {
+    min-height: 80px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  
+    flex-wrap: wrap;
+  }
+  
+  .logo {
+    font-weight: bold;
+    color: var(--color-primary);
+  }
+  
+  .nav-list,
+  .social-list {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+  }
+  
+  .accessibility-controls {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .accessibility-controls button {
+    padding: 0.7rem 1rem;
+    border-radius: var(--radius-sm);
+    background: var(--color-primary);
+    color: white;
+  }
+  
+  /* =========================================
+  HERO
+  ========================================= */
+  .hero {
+    padding: 5rem 0;
+  }
+  
+  /* =========================================
+  ALTERE AQUI O GRID DO HERO
+  ========================================= */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .hero-content h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+  }
+  
+  .btn-primary {
+    width: fit-content;
+  
+    background: var(--color-primary);
+    color: white;
+  
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-md);
+  
+    transition: var(--transition);
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-3px);
+  }
+  
+  /* =========================================
+  CARDS
+  ALTERE AQUI O GRID DOS CARDS
+  ========================================= */
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .card {
+    background: var(--color-surface);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow);
+  
+    transition: var(--transition);
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+  }
+  
+  .card h3 {
+    margin: 1rem 0;
+    color: var(--color-primary);
+  }
+  
+  /* =========================================
+  CARROSSEL
+  ========================================= */
+  .carousel {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .carousel-track-container {
+    overflow: hidden;
+    width: 100%;
+  }
+  
+  .carousel-track {
+    display: flex;
+    transition: transform 0.4s ease;
+  }
+  
+  .slide {
+    min-width: 100%;
+    background: var(--color-surface);
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+  }
+  
+  .carousel-btn {
+    background: var(--color-primary);
+    color: rgb(248, 4, 4);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+  }
+  
+  /* =========================================
+  GALERIA
+  ALTERE AQUI O GRID DA GALERIA
+  ========================================= */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .gallery-item img {
+    height: 260px;
+    object-fit: cover;
+  }
+  
+  /* =========================================
+  ACORDEÃO
+  ========================================= */
+  .accordion-item {
+    background: var(--color-surface);
+    margin-bottom: 1rem;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+  }
+  
+  .accordion-header {
+    width: 100%;
+    padding: 1.2rem;
+  
+    background: var(--color-primary);
+    color: white;
+  
+    text-align: left;
+    font-size: 1rem;
+  }
+  
+  .accordion-content {
+    display: none;
+    padding: 1.2rem;
+  }
+  
+  .accordion-item.active .accordion-content {
+    display: block;
+  }
+  
+  /* =========================================
+  FOOTER
+  ========================================= */
+  .footer {
+    padding: 2rem 0;
+    background: var(--color-primary);
+    color: white;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  /* =========================================
+  SCROLL REVEAL
+  ========================================= */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+  }
+  
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* =========================================
+  RESPONSIVIDADE
+  ========================================= */
+  @media (min-width: 768px) {
+  
+    .hero-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  
+    .benefits-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  
+    .gallery-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  
+  }

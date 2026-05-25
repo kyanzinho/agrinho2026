@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Landing Page acessível sobre Sementes do Bem." />
+
+  <title>Sementes do Bem</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =========================================
+  HEADER
+  ========================================== -->
+  <header class="header" aria-label="Cabeçalho principal">
+    <div class="container header-content">
+
+      <a href="#" class="logo" aria-label="Página inicial Sementes do Bem">
+        🌱 Sementes do Bem
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#impacto">Impacto</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- CONTROLES DE ACESSIBILIDADE -->
+      <div class="accessibility-controls" aria-label="Controles de acessibilidade">
+
+        <button id="increase-font" aria-label="Aumentar fonte">
+          A+
+        </button>
+
+        <button id="decrease-font" aria-label="Diminuir fonte">
+          A-
+        </button>
+
+        <button id="toggle-contrast" aria-label="Ativar alto contraste">
+          Alto Contraste
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+  <!-- =========================================
+  MAIN
+  ========================================== -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero reveal" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+
+        <article class="hero-content">
+          <h1 id="hero-title">
+            Cultivando Esperança Através da Natureza
+          </h1>
+
+          <p>
+            O projeto Sementes do Bem conecta pessoas, comunidades e sustentabilidade através da distribuição de sementes e educação ambiental.
+          </p>
+
+          <a href="#impacto" class="btn-primary">
+            Conheça o impacto
+          </a>
+        </article>
+
+        <div class="hero-image" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=1200&auto=format&fit=crop"
+            alt="Mãos segurando pequenas plantas"
+          />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section reveal" aria-labelledby="sobre-title">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <h2 id="sobre-title">Sobre o Projeto</h2>
+
+          <p>
+            Incentivamos o plantio consciente, a educação ecológica e a transformação social através de pequenas ações.
+          </p>
+        </div>
+
+        <!-- CARDS DINÂMICOS -->
+        <div
+          id="benefits-grid"
+          class="benefits-grid"
+          aria-label="Lista de benefícios"
+        ></div>
+
+      </div>
+
+    </section>
+
+    <!-- IMPACTO -->
+    <section id="impacto" class="section alt-bg reveal" aria-labelledby="impacto-title">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <h2 id="impacto-title">Nosso Impacto</h2>
+
+          <p>
+            Resultados reais construídos junto às comunidades.
+          </p>
+        </div>
+
+        <!-- CARROSSEL -->
+        <div class="carousel" aria-label="Carrossel de impacto">
+
+          <button class="carousel-btn prev" aria-label="Slide anterior">
+            ◀
+          </button>
+
+          <div class="carousel-track-container">
+
+            <div id="carousel-track" class="carousel-track">
+              <!-- Slides renderizados via JS -->
+            </div>
+
+          </div>
+
+          <button class="carousel-btn next" aria-label="Próximo slide">
+            ▶
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section reveal" aria-labelledby="galeria-title">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <h2 id="galeria-title">Galeria Verde</h2>
+
+          <p>
+            Conheça momentos e iniciativas do projeto.
+          </p>
+        </div>
+
+        <!-- GALERIA DINÂMICA -->
+        <div
+          id="gallery-grid"
+          class="gallery-grid"
+          aria-label="Galeria de imagens"
+        ></div>
+
+      </div>
+
+    </section>
+
+    <!-- FAQ / ACORDEÃO -->
+    <section id="faq" class="section alt-bg reveal" aria-labelledby="faq-title">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <h2 id="faq-title">Perguntas Frequentes</h2>
+        </div>
+
+        <div id="accordion-container" class="accordion">
+          <!-- Itens renderizados via JS -->
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =========================================
+  FOOTER
+  ========================================== -->
+  <footer class="footer" aria-label="Rodapé">
+
+    <div class="container footer-content">
+
+      <p>
+        © 2026 Sementes do Bem — Sustentabilidade para todos.
+      </p>
+
+      <nav aria-label="Redes sociais">
+        <ul class="social-list">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
